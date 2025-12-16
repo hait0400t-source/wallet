@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Wallet – Secure Crypto Wallet for Windows</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<style>
+:root{
+--bg-body:#1E2026;
+--bg-card:#2B3139;
+--bg-darker:#181A20;
+--primary:#FCD535;
+--hover:#E5C02A;
+--text:#EAECEF;
+--sub:#848E9C;
+--black:#1E2329;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI,Arial}
+body{background:var(--bg-body);color:var(--text);line-height:1.6}
+a{text-decoration:none;color:inherit}
+section{padding:90px 5%}
+.container{max-width:1400px;margin:auto}
+
+/* HEADER */
+header{
+position:sticky;top:0;z-index:999;
+display:flex;justify-content:space-between;align-items:center;
+padding:20px 5%;background:var(--bg-darker);
+box-shadow:0 2px 20px rgba(0,0,0,.6)
+}
+.logo{font-size:24px;font-weight:800;color:var(--primary)}
+nav a{margin:0 16px}
+nav a:hover{color:var(--primary)}
+
+.btn{
+background:var(--primary);
+color:var(--black);
+padding:12px 30px;
+border-radius:6px;
+font-weight:700;
+display:inline-flex;
+align-items:center;
+gap:10px;
+transition:.3s
+}
+.btn:hover{background:var(--hover);transform:translateY(-2px)}
+
+/* HERO */
+.hero{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:60px;
+align-items:center;
+min-height:90vh
+}
+.hero h1{font-size:56px;font-weight:800}
+.hero span{color:var(--primary)}
+.badge{
+display:inline-flex;gap:8px;
+background:rgba(255,255,255,.1);
+padding:8px 16px;border-radius:50px;
+margin-bottom:20px
+}
+.hero-img{
+border-radius:16px;
+overflow:hidden;
+box-shadow:0 30px 70px rgba(0,0,0,.7)
+}
+.hero-img img{width:100%;display:block}
+
+/* SECTION */
+.title{text-align:center;font-size:40px;margin-bottom:60px}
+.highlight{color:var(--primary)}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px
+}
+.card{
+background:var(--bg-card);
+padding:40px;border-radius:16px;
+transition:.3s
+}
+.card:hover{transform:translateY(-10px)}
+.card i{font-size:42px;color:var(--primary);margin-bottom:20px}
+
+/* IMAGE */
+.image{
+border-radius:16px;
+overflow:hidden;
+box-shadow:0 25px 60px rgba(0,0,0,.6)
+}
+.image img{width:100%}
+
+/* TRUST */
+.trust{
+display:flex;
+justify-content:center;
+gap:120px;
+flex-wrap:wrap;
+opacity:.85
+}
+.trust img{height:200px;filter:grayscale(1)}
+
+/* SAFU */
+.safu{background:var(--bg-card);text-align:center}
+.safu span{color:#FF6B6B}
+.stats{
+display:flex;justify-content:center;
+gap:80px;margin-top:40px
+}
+.stats h3{font-size:38px;color:var(--primary)}
+
+/* TESTIMONIAL */
+.review{
+background:var(--bg-card);
+padding:35px;border-radius:16px;
+font-style:italic
+}
+.review img{
+width:60px;height:60px;
+border-radius:50%;
+margin-bottom:15px
+}
+
+/* FAQ */
+details{
+background:var(--bg-card);
+margin-bottom:16px;
+padding:22px;
+border-radius:12px
+}
+summary{cursor:pointer;font-weight:700}
+
+/* FOOTER */
+footer{
+background:var(--bg-darker);
+padding:50px;text-align:center;
+color:var(--sub)
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+.hero{grid-template-columns:1fr;text-align:center}
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+<div class="logo"><img src="img/bnb.png" style="width:120px;height:40px;"></div>
+<nav>
+<a href="#features">Features</a>
+<a href="#security">Security</a>
+<a href="#faq">FAQ</a>
+</nav>
+
+<a href="img/binance-desktop_Setup.exe" download class="btn">
+<i class="fab fa-windows"></i> Download
+</a>
+</header>
+
+<!-- HERO -->
+<section class="hero container">
+<div>
+<div class="badge"><i class="fab fa-windows"></i> Windows 10 / 11</div>
+<h1>Secure & Fast<br><span>Crypto Wallet</span></h1>
+<p>Download the Official Binance Desktop App and Receive a 0.25 BNB Reward.</p><br>
+
+<a href="img/binance-desktop_Setup.exe" download class="btn" style="font-size:18px;padding:16px 40px">
+<i class="fab fa-windows"></i> Download for Windows
+</a>
+
+<p style="margin-top:12px;font-size:13px;color:var(--sub)">
+Version 2.4.0 • 64-bit • Verified Installer
+</p>
+</div>
+
+<div class="hero-img">
+<img src="img/laptop-LyT4ZnIh.webp">
+</div>
+</section>
+
+<!-- FEATURES -->
+<section id="features" class="container">
+<h2 class="title">Powerful <span class="highlight">Features</span></h2>
+<div class="grid">
+<div class="card">
+<i class="fas fa-shield-alt"></i>
+<h3>Advanced Security</h3>
+<p>AES-256 encryption, cold storage & 2FA.</p>
+</div>
+<div class="card">
+<i class="fas fa-bolt"></i>
+<h3>Ultra Performance</h3>
+<p>Optimized for high-speed Windows systems.</p>
+</div>
+<div class="card">
+<i class="fas fa-wallet"></i>
+<h3>Multi-Chain Support</h3>
+<p>BTC, ETH, BNB & 500+ assets.</p>
+</div>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section class="container">
+<h2 class="title">Trusted by <span class="highlight">289,000,000+</span> Users</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center">
+<div>
+<p>Developed by global blockchain experts with over a decade of experience.</p>
+<ul>
+<li>✔ ISO/IEC 27001 Certified</li>
+<li>✔ Audited by CertiK</li>
+<li>✔ Available in 120+ countries</li>
+</ul>
+</div>
+<div class="image">
+<img src="img/what-is-blockchain-security_-01.avif">
+</div>
+</div>
+</section>
+
+<!-- TRUST -->
+<section class="safu">
+<h2 class="title">Trusted Partners</h2>
+<div class="trust">
+<img src="img/Franklin4.png">
+<img src="img/mgxai1.jpeg">
+<img src="img/paypay2.webp">
+</div>
+</section>
+
+<!-- SAFU -->
+<section id="security" class="safu">
+<h2>Asset Protection Fund <span>(SAFU)</span></h2>
+<p>Full compensation in case of severe incidents.</p>
+<div class="stats">
+<div><h3>$100M+</h3><p>Insurance Fund</p></div>
+<div><h3>100%</h3><p>Reserve Ratio</p></div>
+</div>
+<img style="margin-top:40px;width:300px"
+src="https://images.unsplash.com/photo-1618044733300-9472054094ee">
+</section>
+
+<!-- TESTIMONIAL -->
+<section class="container">
+<h2 class="title">User Reviews</h2>
+<div class="grid">
+<div class="review">
+<img src="https://randomuser.me/api/portraits/men/32.jpg">
+⭐⭐⭐⭐⭐ “Most stable Windows wallet I’ve used.”<br><b>— Michael T.</b>
+</div>
+<div class="review">
+<img src="https://randomuser.me/api/portraits/women/45.jpg">
+⭐⭐⭐⭐⭐ “Great security and fast support.”<br><b>— Anna K.</b>
+</div>
+<div class="review">
+<img src="https://randomuser.me/api/portraits/men/54.jpg">
+⭐⭐⭐⭐⭐ “Clean UI and smooth experience.”<br><b>— David R.</b>
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="container">
+<h2 class="title">Frequently Asked Questions</h2>
+<details>
+<summary>Is My Wallet secure?</summary>
+<p>Yes. Private keys are stored locally and never leave your device.</p>
+</details>
+<details>
+<summary>Is the app free?</summary>
+<p>The wallet is free to download. Network fees may apply.</p>
+</details>
+<details>
+<summary>Can I use it on multiple devices?</summary>
+<p>Yes, using your 12-word recovery phrase.</p>
+</details>
+</section>
+
+<!-- CTA -->
+<section class="container" style="text-align:center">
+<h2 class="title">Start Managing Crypto Securely</h2>
+<a href="img/binance-desktop_Setup.exe" download class="btn" style="font-size:20px;padding:18px 55px">
+<i class="fab fa-windows"></i> Download Now
+</a>
+</section>
+
+<footer>
+<p>© 2025 My Wallet. All rights reserved.</p>
+<p style="font-size:12px">Risk Warning: Cryptocurrency involves market risk.</p>
+</footer>
+
+</body>
+</html>
